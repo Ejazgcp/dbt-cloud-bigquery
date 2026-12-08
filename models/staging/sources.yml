@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: banking_raw
+    schema: banking_raw
+    tables:
+      - name: customers
+        columns:
+          - name: customer_id
+            tests: [unique, not_null]
+      - name: accounts
+        columns:
+          - name: account_id
+            tests: [unique, not_null]
+      - name: transactions
+        columns:
+          - name: transaction_id
+            tests: [unique, not_null]

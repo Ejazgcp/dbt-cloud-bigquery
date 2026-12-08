@@ -1,0 +1,13 @@
+name: banking
+version: "1.0.0"
+profile: banking
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+models:
+  banking:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
